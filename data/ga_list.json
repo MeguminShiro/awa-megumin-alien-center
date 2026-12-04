@@ -1,6 +1,6 @@
 {
-  "last_updated": 1796272775313,
-  "total": 885,
+  "last_updated": 1796363180071,
+  "total": 886,
   "initial_scan_complete": false,
   "giveaways": {
     "139114": {
@@ -3552,6 +3552,10 @@
     },
     "2176689": {
       "title": "The Legend of California Closed Alpha",
+      "tier": "1+"
+    },
+    "2176871": {
+      "title": "DUNK Closed Playtest",
       "tier": "1+"
     }
   }
