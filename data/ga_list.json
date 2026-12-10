@@ -1,6 +1,6 @@
 {
-  "last_updated": 1796880732269,
-  "total": 887,
+  "last_updated": 1796940164704,
+  "total": 888,
   "initial_scan_complete": false,
   "giveaways": {
     "139114": {
@@ -3560,6 +3560,10 @@
     },
     "2176886": {
       "title": "World of Tanks Holiday Ops Bonus Code",
+      "tier": "1+"
+    },
+    "2176917": {
+      "title": "World of Warships Alienware Flag Pack",
       "tier": "1+"
     }
   }
