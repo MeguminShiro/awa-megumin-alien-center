@@ -1,6 +1,6 @@
 {
-  "last_updated": 1796826178732,
-  "total": 886,
+  "last_updated": 1796880732269,
+  "total": 887,
   "initial_scan_complete": false,
   "giveaways": {
     "139114": {
@@ -3556,6 +3556,10 @@
     },
     "2176871": {
       "title": "DUNK Closed Playtest",
+      "tier": "1+"
+    },
+    "2176886": {
+      "title": "World of Tanks Holiday Ops Bonus Code",
       "tier": "1+"
     }
   }
