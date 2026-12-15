@@ -2,7 +2,7 @@ name: Update GA List
 
 on:
   schedule:
-    - cron: '0 * * * *' # Runs every 30 minutes
+    - cron: '3,13,23,33,43,53 * * * *' # Runs every 10 minutes at off-peak minutes
   workflow_dispatch: # Allows manual trigger
 
 permissions:
@@ -26,6 +26,6 @@ jobs:
       - name: Commit and Push Changes
         run: |
           git config --global user.name 'github-actions[bot]'
-          git config --global user.email 'github-actions[bot]@users.noreply.github.com'
+          git config --global user.email 'github-actions[bot]@https://github.com'
           git add data/ga_list.json
           git diff --quiet && git diff --staged --quiet || (git commit -m "Auto-update GA List" && git push)
