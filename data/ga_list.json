@@ -1,6 +1,6 @@
 {
-  "last_updated": 1797267475395,
-  "total": 888,
+  "last_updated": 1797381581956,
+  "total": 892,
   "initial_scan_complete": false,
   "giveaways": {
     "139114": {
@@ -3562,8 +3562,24 @@
       "title": "World of Tanks Holiday Ops Bonus Code",
       "tier": "1+"
     },
+    "2176902": {
+      "title": "Machinarium",
+      "tier": "1+"
+    },
+    "2176903": {
+      "title": "Signs of Life",
+      "tier": "1+"
+    },
+    "2176905": {
+      "title": "Stream Train",
+      "tier": "1+"
+    },
     "2176917": {
       "title": "World of Warships Alienware Flag Pack",
+      "tier": "1+"
+    },
+    "2176920": {
+      "title": "Chainers Farm Super Start Bundle",
       "tier": "1+"
     }
   }
