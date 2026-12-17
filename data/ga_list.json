@@ -1,6 +1,6 @@
 {
-  "last_updated": 1797518462085,
-  "total": 892,
+  "last_updated": 1797535208416,
+  "total": 893,
   "initial_scan_complete": false,
   "giveaways": {
     "139114": {
@@ -3580,6 +3580,10 @@
     },
     "2176920": {
       "title": "Chainers Farm Super Start Bundle",
+      "tier": "1+"
+    },
+    "2176958": {
+      "title": "Nightholme Playtest",
       "tier": "1+"
     }
   }
