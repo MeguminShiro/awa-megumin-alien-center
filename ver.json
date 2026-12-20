@@ -18,6 +18,8 @@
       "Widget Size Position ｜ Added Custom size and fixed out of border issue (so it'll remain in screen)."
     ]
   },
-  "url": "https://github.com/MeguminShiro/awa-megumin-alien-center/releases/tag/v2.0.0",
+  "url": "https://github.com/MeguminShiro/awa-megumin-alien-center/releases/tag/v3.0.0",
+  "zip": "https://github.com/MeguminShiro/awa-megumin-alien-center/releases/download/v3.0.0/AMC-v3.0.0.zip",
+  "sha256": "",
   "releaseDate": "2026-06-20"
 }
