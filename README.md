@@ -86,3 +86,6 @@ When AMC shows a new version, click **Update now**. Your browser asks once wheth
 
 ## 🔮 Upcoming
 - [ ] Mini-Tour to explain how the widget works and each section.
+
+## 💖 Credits
+- **简体中文 translation**｜[@BOOGAY](https://github.com/BOOGAY)
