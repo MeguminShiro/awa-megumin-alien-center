@@ -1,25 +1,38 @@
 {
-  "latest": "2.0.0",
+  "latest": "3.0.0",
   "changelog": {
     "✨ Features": [
-      "Achievements         ｜ Check your Achievement progress all in one place.",
-      "Marketplace          ｜ Check all ongoing Artifact & Marketplace & Premium Rewards Info with expiration timer.",
-      "Watch Twitch List    ｜ Built‑in channel live checker and redirection to stream channel directly."
+      "Artifact Timer Reset ｜ Labeled Reset Timer button that opens the Artifacts page and resets the timer for you.",
+      "Auto Refresh         ｜ Daily progress refreshes on page load, when you return to the tab and every 10 minutes; Battle Pass hourly.",
+      "Battle Pass          ｜ New tab with Battle Tokens and Milestones progress, rewards list and season countdown.",
+      "Daily HUD            ｜ Minimized widget shows Quests, Site, Twitch, Steam, Game Vault, Artifact and Battle Pass at a glance, plus a reminder strip.",
+      "Font Options         ｜ More font families and sizes from 12px to 22px for easier reading.",
+      "Light Mode           ｜ New light theme, switchable in Options under Display.",
+      "Minimized Bar Style  ｜ Choose between Daily HUD or Compact minimized bar.",
+      "One-Click Update     ｜ Chromium users update with one button through a small Windows updater; Firefox keeps updating from Mozilla.",
+      "Region GA            ｜ Community GA now lists giveaways from every AWA region, tagged by region.",
+      "Side Tab Bar         ｜ Grouped icon tabs with pin-to-show labels, replacing the old crowded tab rows.",
+      "Swap Plan            ｜ Plan the next 7 days of artifact swaps with a searchable picker that shows each artifact's effect, share it to Discord, and get optional reminders.",
+      "Update Window        ｜ New update screen with full changelog, shown once per version."
     ],
     "🐞 Fixes": [
-      "Community Event List ｜ Updated detection for multiple events and milestone progress",
-      "Community GA & GA    ｜ Faster loading and less memory usage for checking.",
-      "Daily Quest Revamp   ｜ Updated detection due to Cataboom (Minigames) retirement.",
-      "FAQ Section Revamp   ｜ Removed obsolete infos and added newer ones.",
-      "Game Vault Detection ｜ Added Countdown timer & Fixed detection issue due to site CKEditor issue.",
-      "Promotional Calendar ｜ Separated from the newer Weekly Calendar appearance.",
-      "Steam Quest Revamp   ｜ Updated detection due to site structure changes.",
-      "UI Redesign          ｜ Switched to a better readable and a little modern format display.",
-      "Widget Size Position ｜ Added Custom size and fixed out of border issue (so it'll remain in screen)."
+      "Artifact Set Bonus   ｜ Active set perks now count toward artifact bonus totals and ARP estimates.",
+      "Code Cleanup         ｜ Removed unused code and merged duplicates for a lighter extension.",
+      "Community GA         ｜ No more connection errors in the extension page.",
+      "Countdown Timers     ｜ All timers now share one lightweight ticker instead of constant refreshing.",
+      "Font Size            ｜ Font size option now scales the whole widget properly.",
+      "GA End Times         ｜ End times line up even when hours or minutes have a single digit.",
+      "Giveaway Status      ｜ Fixed login detection so GA claim status checks run properly.",
+      "Giveaway Tier        ｜ ARP-cost giveaways now clearly shown as ARP instead of a tier.",
+      "Site Style Conflict  ｜ Widget styles no longer affect Alienware Arena pages, and vice versa.",
+      "Status Display       ｜ Statuses shown as clean colored text with highlighted rows instead of emoji.",
+      "Translations         ｜ Quest error messages now translated and obsolete text removed.",
+      "UI Redesign          ｜ Brand new AlienFX sci-fi HUD theme with chamfered panels and energy accents.",
+      "Update Checker       ｜ No longer reports an update when the installed version is newer."
     ]
   },
   "url": "https://github.com/MeguminShiro/awa-megumin-alien-center/releases/tag/v3.0.0",
   "zip": "https://github.com/MeguminShiro/awa-megumin-alien-center/releases/download/v3.0.0/AMC-v3.0.0.zip",
   "sha256": "C2288CF9BEFEE3547D6F07AFE7ADEF538E8DB17859EDE515067139265C4443B4",
-  "releaseDate": "2026-06-20"
+  "releaseDate": "2026-12-20"
 }
