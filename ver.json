@@ -1,38 +1,12 @@
 {
-  "latest": "3.0.0",
+  "latest": "3.0.1",
   "changelog": {
     "✨ Features": [
-      "Artifact Timer Reset ｜ Labeled Reset Timer button that opens the Artifacts page and resets the timer for you.",
-      "Auto Refresh         ｜ Daily progress refreshes on page load, when you return to the tab and every 10 minutes; Battle Pass hourly.",
-      "Battle Pass          ｜ New tab with Battle Tokens and Milestones progress, rewards list and season countdown.",
-      "Daily HUD            ｜ Minimized widget shows Quests, Site, Twitch, Steam, Game Vault, Artifact and Battle Pass at a glance, plus a reminder strip.",
-      "Font Options         ｜ More font families and sizes from 12px to 22px for easier reading.",
-      "Light Mode           ｜ New light theme, switchable in Options under Display.",
-      "Minimized Bar Style  ｜ Choose between Daily HUD or Compact minimized bar.",
-      "One-Click Update     ｜ Chromium users update with one button through a small Windows updater; Firefox keeps updating from Mozilla.",
-      "Region GA            ｜ Community GA now lists giveaways from every AWA region, tagged by region.",
-      "Side Tab Bar         ｜ Grouped icon tabs with pin-to-show labels, replacing the old crowded tab rows.",
-      "Swap Plan            ｜ Plan the next 7 days of artifact swaps with a searchable picker that shows each artifact's effect, share it to Discord, and get optional reminders.",
-      "Update Window        ｜ New update screen with full changelog, shown once per version."
-    ],
-    "🐞 Fixes": [
-      "Artifact Set Bonus   ｜ Active set perks now count toward artifact bonus totals and ARP estimates.",
-      "Code Cleanup         ｜ Removed unused code and merged duplicates for a lighter extension.",
-      "Community GA         ｜ No more connection errors in the extension page.",
-      "Countdown Timers     ｜ All timers now share one lightweight ticker instead of constant refreshing.",
-      "Font Size            ｜ Font size option now scales the whole widget properly.",
-      "GA End Times         ｜ End times line up even when hours or minutes have a single digit.",
-      "Giveaway Status      ｜ Fixed login detection so GA claim status checks run properly.",
-      "Giveaway Tier        ｜ ARP-cost giveaways now clearly shown as ARP instead of a tier.",
-      "Site Style Conflict  ｜ Widget styles no longer affect Alienware Arena pages, and vice versa.",
-      "Status Display       ｜ Statuses shown as clean colored text with highlighted rows instead of emoji.",
-      "Translations         ｜ Quest error messages now translated and obsolete text removed.",
-      "UI Redesign          ｜ Brand new AlienFX sci-fi HUD theme with chamfered panels and energy accents.",
-      "Update Checker       ｜ No longer reports an update when the installed version is newer."
+      "Simplified Chinese   ｜ New language: 简体中文, translated by BOOGAY."
     ]
   },
-  "url": "https://github.com/MeguminShiro/awa-megumin-alien-center/releases/tag/v3.0.0",
-  "zip": "https://github.com/MeguminShiro/awa-megumin-alien-center/releases/download/v3.0.0/AMC-v3.0.0.zip",
-  "sha256": "1498B7A10F06DF172567D075BF7E7A78C03B9B27C1B0270034C39C584B39F763",
+  "url": "https://github.com/MeguminShiro/awa-megumin-alien-center/releases/tag/v3.0.1",
+  "zip": "https://github.com/MeguminShiro/awa-megumin-alien-center/releases/download/v3.0.1/AMC-v3.0.1.zip",
+  "sha256": "CEB9BE707A1AC806E71245558AD4FA88B0E972D0DB548ED18B3C6A9CE8AF5F8A",
   "releaseDate": "2026-12-20"
 }
