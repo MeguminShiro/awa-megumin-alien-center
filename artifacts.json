@@ -1,0 +1,231 @@
+{
+  "families": [
+    {
+      "name": "Sylphin Fission Blade",
+      "type": "Weapon",
+      "effect": "steam",
+      "tiers": [
+        ["Rust", "Broken Sylphin Fission Blade", 1],
+        ["Bronze", "Basic Sylphin Fission Blade", 2],
+        ["Silver", "Extended Sylphin Fission Blade", 4],
+        ["Gold", "Sylphin Fission Blade Mk1", 6],
+        ["Platinum", "Sylphin Fission Blade Mk3", 8],
+        ["Interstellar", "Kylorf's Sylphin Fission Blade", 12]
+      ]
+    },
+    {
+      "name": "Pn295",
+      "type": "Tech",
+      "effect": "twitch",
+      "tiers": [
+        ["Rust", "Pn295 Unstable", 1],
+        ["Bronze", "Pn295 Controlled", 2],
+        ["Silver", "Pn295 Fusion", 4],
+        ["Gold", "Pn295 Alloy", 7],
+        ["Platinum", "Slyphin Battle Armor", 10],
+        ["Interstellar", "Pn295 Collapsed Star", 15]
+      ]
+    },
+    {
+      "name": "Light Warping",
+      "type": "Language",
+      "effect": "market",
+      "tiers": [
+        ["Rust", "Rudimentary Light Warping", -1],
+        ["Bronze", "Simplistic Light Warping", -3],
+        ["Silver", "Phase Light Warping", -5],
+        ["Gold", "Bonded Phase Light Warping", -8],
+        ["Platinum", "PLW Conduit RX13", -10],
+        ["Interstellar", "Light Warp Forerunners", -15]
+      ]
+    },
+    {
+      "name": "H`erkow Plasma Chamber",
+      "type": "Power",
+      "effect": "all",
+      "tiers": [
+        ["Gold", "H`erkow Plasma Chamber", 10],
+        ["Platinum", "H`erkow Control Center", 15],
+        ["Interstellar", "H`erkow Orb Reactor", 25]
+      ]
+    },
+    {
+      "name": "*** THEM ***",
+      "type": "Chaotic",
+      "effect": "all",
+      "tiers": [
+        ["Rust", "*** THEM ***", -20],
+        ["Bronze", "*** THEM ESCAPED ***", -25]
+      ]
+    },
+    {
+      "name": "H’erkow Warrior Script",
+      "type": "Weapon",
+      "effect": "steam",
+      "tiers": [
+        ["Rust", "H’erkow Warrior Script", 1]
+      ]
+    },
+    {
+      "name": "Scion of the Light",
+      "type": "Tech",
+      "effect": "twitch",
+      "tiers": [
+        ["Rust", "Scion of the Light", 1],
+        ["Bronze", "Scion of the Light: 2nd Sighting", 2]
+      ]
+    },
+    {
+      "name": "Mysterious Text",
+      "type": "Language",
+      "effect": "market",
+      "tiers": [
+        ["Rust", "Mysterious Text", -1],
+        ["Bronze", "Mysterious Text Decipher", -2]
+      ]
+    },
+    {
+      "name": "Chai Stones",
+      "type": "Precious Gems",
+      "effect": "calendar",
+      "tiers": [
+        ["Rust", "Chai Stones - Raw", 1],
+        ["Bronze", "Chai Stones - Unprocessed", 2],
+        ["Silver", "Chai Stones - Processed", 3],
+        ["Gold", "The Stone of Cromcote`", 4],
+        ["Platinum", "H`erkow Fertility Stone", 5],
+        ["Interstellar", "Chai Stone H`erkow Display", 6]
+      ]
+    },
+    {
+      "name": "H`erkow Fertility Robes",
+      "type": "Clothing",
+      "effect": "other",
+      "tiers": [
+        ["Gold", "H`erkow Fertility Robes", "Username color Pink"]
+      ]
+    },
+    {
+      "name": "Pn 295 Unstable Battery",
+      "type": "Weapon",
+      "effect": "steam",
+      "tiers": [
+        ["Rust", "Pn 295 Unstable Battery", 2],
+        ["Bronze", "Pn 295 Stable Battery", 4],
+        ["Silver", "Pn 295 Contained Battery", 6],
+        ["Gold", "Pn 295 Battery Amplifier", 8],
+        ["Platinum", "Pn 295 Cruiser Class Battery Amplifier", 10],
+        ["Interstellar", "Pn 295 Recycler", 15]
+      ]
+    },
+    {
+      "name": "Zorathian Cosmotheque",
+      "type": "Knowledge",
+      "effect": "discord",
+      "tiers": [
+        ["Bronze", "Zorathian Cosmotheque", 1],
+        ["Silver", "Zorathian Data Mine", 2],
+        ["Gold", "5th Dimensional Data", 3],
+        ["Platinum", "Crystalline Quantum Shelving", 4],
+        ["Interstellar", "Zorathian Library", 5]
+      ]
+    },
+    {
+      "name": "Flux",
+      "type": "Social",
+      "effect": "event",
+      "tiers": [
+        ["Rust", "Flux", 5],
+        ["Bronze", "Advanced Flux", 10],
+        ["Silver", "Spocot Board", 20],
+        ["Gold", "Spocot Flux Epoc", 30],
+        ["Platinum", "Spocot Flux Final", 40],
+        ["Interstellar", "Spocot Flux Champion", 50]
+      ]
+    },
+    {
+      "name": "Ba'li Arches",
+      "type": "Architecture",
+      "effect": "site",
+      "tiers": [
+        ["Bronze", "Ba'li Arches", 1],
+        ["Silver", "Northop Arches", 2],
+        ["Gold", "Golden Arches", 3],
+        ["Platinum", "Apotho Arches", 4],
+        ["Interstellar", "Eye of the Night", 6]
+      ]
+    },
+    {
+      "name": "Gamers Wanted",
+      "type": "Architecture",
+      "effect": "site",
+      "tiers": [
+        ["Silver", "Gamers Wanted", 1],
+        ["Gold", "They're Out There", 2],
+        ["Platinum", "Defy Boundaries", 3],
+        ["Interstellar", "Rise", 4]
+      ]
+    },
+    {
+      "name": "Omniversal Override",
+      "type": "Language",
+      "effect": "market",
+      "tiers": [
+        ["Silver", "Omniversal Override", -2],
+        ["Gold", "Planetary Tranverser", -3],
+        ["Platinum", "Dimensional Articulator", -4],
+        ["Interstellar", "Multi-Planar Transmuter", -5]
+      ]
+    },
+    {
+      "name": "The Black Rose",
+      "type": "Clothing",
+      "effect": "other",
+      "tiers": [
+        ["Rust", "The Black Rose", "Username color Dark Gray"]
+      ]
+    },
+    {
+      "name": "Audio Archive Stone",
+      "type": "Clothing",
+      "effect": "other",
+      "tiers": [
+        ["Interstellar", "Audio Archive Stone", "Username color Tomato"]
+      ]
+    }
+  ],
+  "sets": [
+    {
+      "name": "First Contact",
+      "artifacts": ["Sylphin Fission Blade", "Pn295", "Light Warping"],
+      "effects": [
+        ["calendar", 1],
+        ["other", "Username color Blue"]
+      ]
+    },
+    {
+      "name": "The Stanley Excavation",
+      "artifacts": ["Chai Stones", "H`erkow Fertility Robes", "Pn 295 Unstable Battery"],
+      "effects": [
+        ["steam", 5],
+        ["market", -15]
+      ]
+    },
+    {
+      "name": "Zorathian Renaissance",
+      "artifacts": ["Zorathian Cosmotheque", "Flux", "Ba'li Arches"],
+      "effects": [
+        ["all", 10],
+        ["other", "Username color Blue"]
+      ]
+    },
+    {
+      "name": "Braxtine Garden",
+      "artifacts": ["The Black Rose", "The Crimsom T⋆⟊⟟⍜", "The Nebula C⋆⟊⍜⟟"],
+      "effects": [
+        ["all", 500],
+        ["time", 100]
+      ]
+    }
+  ]
+}
