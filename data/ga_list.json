@@ -1,6 +1,6 @@
 {
-  "last_updated": 1797864946694,
-  "total": 893,
+  "last_updated": 1797891950958,
+  "total": 895,
   "initial_scan_complete": false,
   "giveaways": {
     "139114": {
@@ -3574,6 +3574,10 @@
       "title": "Stream Train",
       "tier": "1+"
     },
+    "2176915": {
+      "title": "Teach My Little Sister How To Drive Exclusive Multiplayer Playtest",
+      "tier": "1+"
+    },
     "2176917": {
       "title": "World of Warships Alienware Flag Pack",
       "tier": "1+"
@@ -3584,6 +3588,10 @@
     },
     "2176958": {
       "title": "Nightholme Playtest",
+      "tier": "1+"
+    },
+    "2176972": {
+      "title": "LET MY FAMILY IN Playtest",
       "tier": "1+"
     }
   }
