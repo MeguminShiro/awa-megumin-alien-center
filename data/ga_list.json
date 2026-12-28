@@ -1,6 +1,6 @@
 {
-  "last_updated": 1798452610798,
-  "total": 895,
+  "last_updated": 1798490950420,
+  "total": 896,
   "initial_scan_complete": false,
   "giveaways": {
     "139114": {
@@ -3592,6 +3592,10 @@
     },
     "2176972": {
       "title": "LET MY FAMILY IN Playtest",
+      "tier": "1+"
+    },
+    "2177021": {
+      "title": "Evocation Steam Pre-Release Demo",
       "tier": "1+"
     }
   }
